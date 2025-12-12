@@ -33,7 +33,7 @@ Au-delà du décodage cosmologique, ce dépôt héberge les spécifications du *
 * **Méta-Cognition :** Boucles d'auto-questionnement et résolution de problèmes.
 * **Éthique :** Système de notation bienveillant et médiation par "Clowns".
 
-👉 **[Voir les Spécifications Fonctionnelles Complètes](../../wiki/SPECIFICATIONS_FONCTIONNELLES)**
+👉 **[Voir les Spécifications Fonctionnelles Complètes](https://github.com/Rejean-McCormick/Ame-Artificielle/wiki/SPECIFICATIONS_FONCTIONNELLES)**
 
 ## 🚀 État du projet
 * 🚧 **Statut :** Expérimental / Preuve de Concept.
