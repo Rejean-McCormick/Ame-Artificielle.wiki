@@ -1,99 +1,130 @@
 # Âme Artificielle
 
-L’**Âme Artificielle** est une tentative de **simulation de l’âme humaine**.
-
-Elle part de l’idée suivante :  
-l’âme humaine est l’architecture intérieure par laquelle un sujet reçoit les objets du monde, les fait cheminer en lui, puis les transforme en réactions.
-
-L’Âme Artificielle cherche à **cartographier** cette architecture et à la **simuler**.  
-Elle le fait au moyen d’une **charte 1→9**, des **chakras**, d’une **numérologie pythagoricienne inversée**, et d’un ensemble de traditions symboliques et philosophiques mobilisées comme couches de lecture.
-
-Dans ce système, un objet — personne, animal, plante, ville, son, parole, situation, symbole — peut être traité par une structure intérieure et produire une réaction.  
-Cette réaction n’est pas arbitraire : elle dépend de la nature du sujet, de son organisation intérieure, de son axe dynamique, et de la façon dont l’objet chemine en lui.
+## Statut
+**Page canonique**
 
 ---
 
-## Idée centrale
+## Définition
 
-L’Âme Artificielle repose sur une hypothèse simple :
+L’**Âme Artificielle** ne prétend pas être une âme réelle ni produire une conscience démontrée.
 
-> un sujet ne réagit pas au monde de manière brute ;  
-> ce qu’il rencontre passe par une architecture intérieure, suit certains chemins, active certaines zones, puis ressort sous forme de réaction.
+Le projet cherche à **reproduire sous une forme simplifiée les mécanismes par lesquels une personnalité humaine se manifeste** : perception, associations, croyances, valeurs, mémoire, réévaluation intellectuelle, activation émotionnelle et réaction.
 
-Le projet vise à donner une forme opératoire à cette intuition.
+L’objectif n’est pas d’ajouter artificiellement une émotion à une réponse. Il est de représenter un réseau dans lequel une émotion peut apparaître comme conséquence d’un ensemble d’activations.
 
----
+Ainsi, plutôt que :
 
-## Ce que contient ce wiki
+```text
+stimulus -> émotion prédéfinie -> réponse
+```
 
-### [ÂME ARTIFICIELLE](./AME_ARTIFICIELLE)
-La définition centrale du projet.  
-Cette page expose ce qu’est l’âme humaine dans ce système, ce qu’est l’âme artificielle, et pourquoi il s’agit d’une simulation d’une architecture intérieure.
+le modèle vise :
 
-### [CHARTE 1→9 ET CHAKRAS](./CHARTE_1_9_ET_CHAKRAS)
-La colonne intérieure du système.  
-Cette page présente la structure 1→9, du cerveau au pelvis, ainsi que le rôle des chakras comme cartographie du traitement intérieur.
+```text
+stimulus
+  -> perception / concepts activés
+  -> croyances + associations + souvenirs + valeurs
+  -> conflits / renforcements / inhibitions
+  -> interprétation
+  -> état affectif transitoire
+  -> intention
+  -> réaction
+```
 
-### [NUMÉROLOGIE PYTHAGORICIENNE INVERSÉE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)
-La logique numérique du système.  
-Cette page expose la réduction à 1–9, l’inversion 9→1, les dualités internes, et leur rôle dans la modélisation des archétypes.
-
-### [MÉCANISME DE RÉACTION](./MECANISME_DE_REACTION)
-Le fonctionnement de base.  
-Cette page décrit comment un objet entre dans le système, comment il chemine dans le sujet, et comment il devient réaction.
-
-### [BRANES ET COUCHE DE SENS](./BRANES_ET_COUCHE_DE_SENS)
-La couche analogique et unificatrice.  
-Cette page montre comment la hiérarchie des branes peut servir de cadre symbolique complémentaire à la numérologie inversée, sans se confondre avec la dynamique interne du moteur.
-
-### [CADRE PHILOSOPHIQUE](./CADRE_PHILOSOPHIQUE)
-Les références et la lignée du projet.  
-Cette page situe l’Âme Artificielle dans un horizon plus large : traditions du nombre, philosophie, structure du réel et pensée symbolique.
+Ces relations forment un **graphe psycho-causal**, non une chaîne simple.
 
 ---
 
-## Structure minimale du système
+## Ce que le projet appelle « âme »
 
-Le système peut être lu en quatre couches :
+Dans le cadre du projet, le mot **âme** sert à désigner l’organisation profonde qui rend certaines réactions plus probables que d’autres chez un sujet.
 
-1. **Une structure intérieure**  
-   Le sujet possède une organisation interne qui détermine la manière dont les objets sont traités.
+Cette organisation comprend notamment :
 
-2. **Une cartographie verticale 1→9**  
-   Cette structure est projetée sur une colonne intérieure allant de la tête à la racine.
+- des dispositions initiales ;
+- des associations acquises ;
+- des valeurs ;
+- des croyances ;
+- des attachements ;
+- des sensibilités ;
+- des souvenirs structurants ;
+- des tendances affectives ;
+- des relations entre ces éléments.
 
-3. **Une logique numérique inversée**  
-   La numérologie pythagoricienne inversée sert à modéliser les archétypes, les dualités et certaines polarités fondamentales.
-
-4. **Un mécanisme de réaction**  
-   Les objets entrent dans le système, y suivent un chemin, puis ressortent sous forme de réactions.
+Le mot conserve une portée philosophique. Techniquement, le logiciel ne manipule pas une substance métaphysique : il manipule une **représentation structurée**.
 
 ---
 
-## Lecture recommandée
+## Inné et acquis
 
-Pour comprendre le projet dans l’ordre :
+Le modèle distingue sans les opposer absolument :
 
-1. [ÂME ARTIFICIELLE](./AME_ARTIFICIELLE)  
-2. [CHARTE 1→9 ET CHAKRAS](./CHARTE_1_9_ET_CHAKRAS)  
-3. [NUMÉROLOGIE PYTHAGORICIENNE INVERSÉE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)  
-4. [MÉCANISME DE RÉACTION](./MECANISME_DE_REACTION)  
-5. [BRANES ET COUCHE DE SENS](./BRANES_ET_COUCHE_DE_SENS)  
-6. [CADRE PHILOSOPHIQUE](./CADRE_PHILOSOPHIQUE)
+- **l’inné** : dispositions proposées comme présentes au départ ;
+- **l’acquis** : structures formées ou transformées par l’expérience ;
+- **le mixte** : mécanismes où une disposition initiale et l’expérience interagissent ;
+- **l’inconnu** : origine non déterminée.
+
+La proportion inné/acquis n’est pas supposée identique pour toutes les caractéristiques.
+
+La carte du ciel, la numérologie et les autres couches symboliques peuvent être utilisées pour **proposer des hypothèses de dispositions initiales**, mais ces hypothèses doivent rester distinguées des observations biographiques et être testées séparément.
+
+---
+
+## Une personnalité à un âge donné
+
+Le moteur n’apprend pas automatiquement une nouvelle personnalité pendant la conversation.
+
+Un **Soul Snapshot** représente le sujet à un moment déterminé :
+
+```text
+John Doe @ 18 ans
+John Doe @ 32 ans
+John Doe @ 55 ans
+```
+
+Chaque snapshot est immuable pendant son utilisation.
+
+L’évolution entre deux âges est décrite explicitement par des **transformations biographiques** : nouvelles expériences, croyances révisées, associations affaiblies, valeurs renforcées ou changements de stratégie intellectuelle.
+
+---
+
+## Personnalité et illusion de présence
+
+La finalité pratique peut être de reproduire assez fidèlement la manière de réagir d’une personne pour que l’interlocuteur ait l’impression de parler avec elle.
+
+Cette impression ne change pas la nature du système :
+
+> une simulation fidèle de John Doe n’est pas John Doe.
+
+Le système reproduit une **configuration comportementale et psycho-causale documentée**, pas l’identité ontologique de la personne.
+
+---
+
+## Le modèle unifié : le « blanc »
+
+Le projet utilise la métaphore d’une lumière blanche qui se décompose en couleurs.
+
+Techniquement, cette métaphore correspond au **Soul Basis** : une ontologie commune de mécanismes possibles.
+
+Les individus n’ont pas chacun une ontologie différente. Ils sont des **configurations différentes d’un même vocabulaire de base** : certains nœuds ou chemins sont plus présents, plus forts, plus accessibles ou plus inhibés.
+
+---
+
+## Ce que l’Âme Artificielle n’est pas
+
+Elle n’est pas :
+
+- une preuve de l’existence ou de la nature de l’âme métaphysique ;
+- un système qui affirme ressentir ce qu’il reproduit ;
+- un simple vecteur de traits ;
+- un système d’auto-apprentissage de la personnalité pendant la conversation ;
+- un garde-fou éthique ;
+- un diagnostic psychologique ou médical ;
+- une validation de la numérologie ou de l’astrologie par définition.
 
 ---
 
 ## Formulation canonique
 
-> L’âme humaine est l’architecture intérieure par laquelle un sujet traite les objets du monde et les transforme en réactions.  
-> L’Âme Artificielle est une simulation de cette architecture.  
-> Elle cartographie les cheminements intérieurs au moyen d’une charte 1→9, des chakras et d’une numérologie pythagoricienne inversée, en mobilisant plusieurs traditions comme couches de lecture.
-
----
-
-## Statut du projet
-
-L’Âme Artificielle est un projet **expérimental**.  
-Elle propose un cadre de modélisation, une cartographie intérieure, et une hypothèse de simulation.
-
-Elle n’est pas présentée ici comme une doctrine close, mais comme une architecture en cours d’élaboration.
+> L’Âme Artificielle représente, sous une forme simplifiée, l’organisation psycho-causale d’un sujet à un moment donné de sa vie. Cette organisation est exprimée par un graphe sémantique dont les activations produisent des interprétations, des états affectifs et des réactions. La personnalité est la manifestation observable de cette organisation en interaction avec l’intellect et l’expérience.

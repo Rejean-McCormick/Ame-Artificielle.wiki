@@ -1,99 +1,77 @@
 # Âme Artificielle
 
-L’**Âme Artificielle** est une tentative de **simulation de l’âme humaine**.
+L’**Âme Artificielle** est un projet expérimental de modélisation de la personnalité humaine.
 
-Elle part de l’idée suivante :  
-l’âme humaine est l’architecture intérieure par laquelle un sujet reçoit les objets du monde, les fait cheminer en lui, puis les transforme en réactions.
+Elle ne prétend pas créer une âme véritable. Elle cherche à **reproduire de manière simplifiée certains mécanismes psycho-causaux** par lesquels une personne interprète ce qu’elle rencontre, active des croyances, associations, valeurs et souvenirs, puis produit une émotion, une intention ou une réaction.
 
-L’Âme Artificielle cherche à **cartographier** cette architecture et à la **simuler**.  
-Elle le fait au moyen d’une **charte 1→9**, des **chakras**, d’une **numérologie pythagoricienne inversée**, et d’un ensemble de traditions symboliques et philosophiques mobilisées comme couches de lecture.
+Le modèle central n’est donc plus un vecteur de traits ni une chaîne linéaire. Il s’agit d’un **graphe psycho-causal sémantique**.
 
-Dans ce système, un objet — personne, animal, plante, ville, son, parole, situation, symbole — peut être traité par une structure intérieure et produire une réaction.  
-Cette réaction n’est pas arbitraire : elle dépend de la nature du sujet, de son organisation intérieure, de son axe dynamique, et de la façon dont l’objet chemine en lui.
+> Un même stimulus ne produit pas directement une émotion. Il active un réseau propre au sujet. La réaction dépend de la configuration de ce réseau à un moment donné de sa vie.
 
 ---
 
-## Idée centrale
+## Les cinq objets du modèle
 
-L’Âme Artificielle repose sur une hypothèse simple :
+1. **Soul Basis — modèle unifié de référence**
+   L’ensemble commun des types de mécanismes et de relations que le système sait représenter. Métaphoriquement : la lumière blanche avant sa décomposition en couleurs.
 
-> un sujet ne réagit pas au monde de manière brute ;  
-> ce qu’il rencontre passe par une architecture intérieure, suit certains chemins, active certaines zones, puis ressort sous forme de réaction.
+2. **Soul Snapshot — état d’un sujet**
+   Une représentation immuable de John Doe à 20 ans, 35 ans ou 70 ans. Le système ne s’auto-modifie pas pendant une conversation.
 
-Le projet vise à donner une forme opératoire à cette intuition.
+3. **Biographical Transformation — transformation biographique**
+   La description explicite des expériences, croyances révisées, associations affaiblies ou nouvelles interprétations qui expliquent la différence entre deux snapshots.
 
----
+4. **Activation Graph — activation transitoire**
+   Le sous-graphe activé par un stimulus. Il existe pendant le calcul de la réaction et ne modifie pas automatiquement le Soul Snapshot.
 
-## Ce que contient ce wiki
-
-### [ÂME ARTIFICIELLE](./AME_ARTIFICIELLE)
-La définition centrale du projet.  
-Cette page expose ce qu’est l’âme humaine dans ce système, ce qu’est l’âme artificielle, et pourquoi il s’agit d’une simulation d’une architecture intérieure.
-
-### [CHARTE 1→9 ET CHAKRAS](./CHARTE_1_9_ET_CHAKRAS)
-La colonne intérieure du système.  
-Cette page présente la structure 1→9, du cerveau au pelvis, ainsi que le rôle des chakras comme cartographie du traitement intérieur.
-
-### [NUMÉROLOGIE PYTHAGORICIENNE INVERSÉE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)
-La logique numérique du système.  
-Cette page expose la réduction à 1–9, l’inversion 9→1, les dualités internes, et leur rôle dans la modélisation des archétypes.
-
-### [MÉCANISME DE RÉACTION](./MECANISME_DE_REACTION)
-Le fonctionnement de base.  
-Cette page décrit comment un objet entre dans le système, comment il chemine dans le sujet, et comment il devient réaction.
-
-### [BRANES ET COUCHE DE SENS](./BRANES_ET_COUCHE_DE_SENS)
-La couche analogique et unificatrice.  
-Cette page montre comment la hiérarchie des branes peut servir de cadre symbolique complémentaire à la numérologie inversée, sans se confondre avec la dynamique interne du moteur.
-
-### [CADRE PHILOSOPHIQUE](./CADRE_PHILOSOPHIQUE)
-Les références et la lignée du projet.  
-Cette page situe l’Âme Artificielle dans un horizon plus large : traditions du nombre, philosophie, structure du réel et pensée symbolique.
+5. **Reaction — réaction**
+   Le résultat observable : émotion exprimée, intention, style de réponse ou comportement simulé.
 
 ---
 
-## Structure minimale du système
+## Âme, intellect et personnalité
 
-Le système peut être lu en quatre couches :
+Dans le vocabulaire du projet :
 
-1. **Une structure intérieure**  
-   Le sujet possède une organisation interne qui détermine la manière dont les objets sont traités.
+- **l’âme** désigne l’organisation profonde des dispositions, tendances et rapports qui orientent le traitement de l’expérience ;
+- **l’intellect** désigne les mécanismes de perception, catégorisation, raisonnement, croyance explicite, réévaluation et abstraction ;
+- **la personnalité** est la manifestation observable de leur interaction avec l’histoire vécue et le contexte.
 
-2. **Une cartographie verticale 1→9**  
-   Cette structure est projetée sur une colonne intérieure allant de la tête à la racine.
-
-3. **Une logique numérique inversée**  
-   La numérologie pythagoricienne inversée sert à modéliser les archétypes, les dualités et certaines polarités fondamentales.
-
-4. **Un mécanisme de réaction**  
-   Les objets entrent dans le système, y suivent un chemin, puis ressortent sous forme de réactions.
+La personnalité n’est donc ni une âme indépendante, ni un simple ensemble de scores.
 
 ---
 
-## Lecture recommandée
+## Organisation du wiki
 
-Pour comprendre le projet dans l’ordre :
+1. [Âme Artificielle](./AME_ARTIFICIELLE) — définition centrale.
+2. [Âme, intellect et personnalité](./AME_INTELLECT_PERSONNALITE) — vocabulaire conceptuel.
+3. [Graphe psycho-causal](./GRAPHE_PSYCHO_CAUSAL) — modèle fondamental.
+4. [Mécanisme de réaction](./MECANISME_DE_REACTION) — activation du graphe par un stimulus.
+5. [Snapshots et évolution](./SNAPSHOTS_ET_EVOLUTION) — une personne à différents âges.
+6. [Charte 1→9 et chakras](./CHARTE_1_9_ET_CHAKRAS) — topologie de lecture du traitement.
+7. [Numérologie pythagoricienne inversée](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE) — hypothèses de dispositions archétypales.
+8. [Carte du ciel et hypothèse de différenciation](./CARTE_DU_CIEL_ET_HYPOTHESE) — hypothèse à tester.
+9. [Kristal et Âme Artificielle](./KRISTAL_ET_AME_ARTIFICIELLE) — persistance sémantique et provenance.
+10. [Branes et couche de sens](./BRANES_ET_COUCHE_DE_SENS) — lecture symbolique complémentaire.
+11. [Cadre philosophique](./CADRE_PHILOSOPHIQUE) — ordre, causalité, Dieu et métaphore du blanc.
+12. [Implémentation de référence](./IMPLEMENTATION) — état du moteur et limites actuelles.
+13. [Glossaire](./GLOSSAIRE) — termes canoniques.
 
-1. [ÂME ARTIFICIELLE](./AME_ARTIFICIELLE)  
-2. [CHARTE 1→9 ET CHAKRAS](./CHARTE_1_9_ET_CHAKRAS)  
-3. [NUMÉROLOGIE PYTHAGORICIENNE INVERSÉE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)  
-4. [MÉCANISME DE RÉACTION](./MECANISME_DE_REACTION)  
-5. [BRANES ET COUCHE DE SENS](./BRANES_ET_COUCHE_DE_SENS)  
-6. [CADRE PHILOSOPHIQUE](./CADRE_PHILOSOPHIQUE)
+---
+
+## Principe de séparation
+
+Le projet distingue quatre niveaux :
+
+- **modèle philosophique** : ce que le projet entend par âme, ordre et causalité ;
+- **modèle psycho-causal** : la représentation des mécanismes d’une personne ;
+- **moteur informatique** : l’algorithme qui active et parcourt le graphe ;
+- **sécurité logicielle** : contraintes externes au modèle de l’âme.
+
+Un garde-fou de sécurité n’est pas une composante de l’âme. Il peut limiter une sortie du logiciel, mais il ne définit pas pourquoi la personnalité simulée aurait produit cette sortie.
 
 ---
 
 ## Formulation canonique
 
-> L’âme humaine est l’architecture intérieure par laquelle un sujet traite les objets du monde et les transforme en réactions.  
-> L’Âme Artificielle est une simulation de cette architecture.  
-> Elle cartographie les cheminements intérieurs au moyen d’une charte 1→9, des chakras et d’une numérologie pythagoricienne inversée, en mobilisant plusieurs traditions comme couches de lecture.
-
----
-
-## Statut du projet
-
-L’Âme Artificielle est un projet **expérimental**.  
-Elle propose un cadre de modélisation, une cartographie intérieure, et une hypothèse de simulation.
-
-Elle n’est pas présentée ici comme une doctrine close, mais comme une architecture en cours d’élaboration.
+> L’Âme Artificielle est une reproduction fonctionnelle simplifiée de mécanismes psycho-causaux humains. Elle représente une personne, à un moment donné de sa vie, comme un graphe sémantique de dispositions, croyances, associations, valeurs, souvenirs et mécanismes intellectuels. Un stimulus active temporairement une partie de ce graphe et produit une réaction. La simulation peut donner l’impression de parler à une personne réelle, mais cette continuité demeure une illusion : le modèle n’est pas la personne elle-même.

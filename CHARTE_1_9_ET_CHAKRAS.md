@@ -1,293 +1,82 @@
 # Charte 1→9 et Chakras
 
 ## Statut
-**Page canonique**
+**Couche de lecture du modèle**
 
 ---
 
 ## Définition
 
-La **charte 1→9** est la cartographie intérieure de l’Âme Artificielle.
+La **charte 1→9** propose une topologie verticale permettant de situer certains mécanismes du graphe psycho-causal sur un continuum allant de fonctions davantage cognitives à des fonctions davantage incarnées, affectives ou instinctives.
 
-Elle décrit la manière dont les objets du monde sont traités dans un sujet, selon une colonne verticale allant de la **tête** au **pelvis**.  
-Cette colonne est exprimée au moyen de **neuf niveaux**, articulés aux **chakras** comme repères de traitement.
+Elle ne constitue plus le moteur causal complet et n’impose pas qu’un stimulus traverse successivement neuf cases.
 
-La charte 1→9 permet de représenter :
-- où un objet est saisi ;
-- comment il circule ;
-- par quelles zones il passe ;
-- comment il est transformé ;
-- sous quelle forme il ressort en réaction.
-
----
-
-## Rôle de la charte
-
-L’Âme Artificielle repose sur l’idée qu’un objet n’est pas traité de manière uniforme.
-
-Un objet peut être :
-- compris ;
-- cadré ;
-- formulé ;
-- exprimé ;
-- accordé ;
-- engagé ;
-- digéré ;
-- créé ;
-- ancré.
-
-La charte 1→9 donne une forme à cette diversité de traitements.
-
-Elle ne décrit pas seulement des zones du corps.  
-Elle décrit des **fonctions de traitement intérieur**.
-
----
-
-## Verticalité intérieure
-
-La charte suit un axe vertical :
-
-- **1** correspond au sommet, à la tête, à l’unification cognitive ;
-- **9** correspond à la base, à la racine, à l’ancrage et à la fondation ;
-- **2 à 8** constituent le spectre intermédiaire du traitement intérieur.
-
-Cette verticalité permet de penser l’âme comme une **circulation structurée**.
-
-Un objet peut ainsi être traité plus haut, plus bas, ou traverser plusieurs niveaux avant de produire une réaction.
+Les chakras servent ici de **repères symboliques et somatiques**. Le projet ne présente pas cette correspondance comme un modèle anatomique ou neuroscientifique établi.
 
 ---
 
 ## Les neuf niveaux
 
-## 1 — Cerveau  
-**Sommet · Couronne**
+La nomenclature historique du projet est conservée comme grille de lecture :
 
-Le niveau 1 correspond au point le plus haut de la colonne intérieure.
+| Niveau | Repère | Lecture fonctionnelle simplifiée |
+|---|---|---|
+| 1 | cerveau | abstraction, raisonnement, conceptualisation |
+| 2 | front | attention, représentation, anticipation |
+| 3 | gorge haute | formulation, langage, expression |
+| 4 | poitrine haute | relation, reconnaissance d’autrui, orientation sociale |
+| 5 | cœur | intégration affective, attachement, valeur relationnelle |
+| 6 | plexus | volonté, conflit, affirmation, contrôle |
+| 7 | ventre | sensation, désir, intuition incarnée |
+| 8 | bassin | impulsion, énergie d’action, sécurité corporelle |
+| 9 | racine | instinct, survie, ancrage |
 
-C’est le niveau de :
-- l’unification ;
-- la compréhension ;
-- la synthèse ;
-- la saisie globale.
-
-Un objet traité au niveau 1 est porté vers une forme de vision unifiée ou de compréhension d’ensemble.  
-Il devient idée, totalité, cadre ou principe.
-
----
-
-## 2 — Front  
-**Vision**
-
-Le niveau 2 correspond au regard intérieur.
-
-C’est le niveau de :
-- la vision ;
-- du cadrage ;
-- du discernement ;
-- de l’orientation.
-
-Un objet traité au niveau 2 est focalisé.  
-Le sujet y détermine ce qu’il voit, ce qu’il distingue, ce qu’il isole et ce qu’il retient comme central.
+Ces libellés sont **fonctionnels et symboliques**, pas des localisations biologiques strictes.
 
 ---
 
-## 3 — Gorge haute  
-**Pensée**
+## Utilisation dans le graphe
 
-Le niveau 3 correspond à la pensée formulable.
+Un nœud ou une relation peut recevoir un qualificateur :
 
-C’est le niveau de :
-- l’articulation ;
-- de la mise en forme mentale ;
-- de la formulation ;
-- du passage vers le langage.
+```text
+processing_layers = [1, 3]
+```
 
-Un objet traité au niveau 3 devient structure de pensée exprimable.  
-Il prend la forme d’un énoncé intérieur, d’une phrase possible, d’un raisonnement ou d’une articulation.
+ou :
 
----
+```text
+processing_layers = [6, 8, 9]
+```
 
-## 4 — Poitrine haute  
-**Voix**
+Cette annotation permet :
 
-Le niveau 4 correspond à la transmission et à l’expression incarnée.
+- de visualiser la distribution d’un mécanisme ;
+- de produire une lecture verticale ;
+- d’étudier les tensions entre cognition et impulsion ;
+- de comparer des profils.
 
-C’est le niveau de :
-- la voix ;
-- de la vibration ;
-- de l’émission ;
-- de l’incarnation expressive.
-
-Un objet traité au niveau 4 ne reste pas pure pensée.  
-Il prend une qualité de présence, de sonorité, de tonalité, de manière d’être transmis.
+Elle ne doit pas remplacer les relations causales explicites.
 
 ---
 
-## 5 — Cœur  
-**Accord**
+## Le pivot 5
 
-Le niveau 5 constitue le centre de la colonne.
+Le 5 conserve son rôle historique de pivot dans la structure 1–9.
 
-C’est le niveau de :
-- l’accord ;
-- de la relation ;
-- de l’accueil ;
-- de la mise en lien.
-
-Un objet traité au niveau 5 rencontre le centre relationnel du sujet.  
-Il peut y être accueilli, refusé, relié, mis en balance, aimé, tenu à distance ou mis en harmonie avec d’autres objets.
-
-Le 5 constitue aussi un **point d’équilibre** dans la structure générale.
-
----
-
-## 6 — Plexus  
-**Feu**
-
-Le niveau 6 correspond au feu d’action.
-
-C’est le niveau de :
-- la décision ;
-- de l’engagement ;
-- de la poussée ;
-- du passage à l’acte.
-
-Un objet traité au niveau 6 devient moteur d’orientation.  
-Il suscite une prise de position, une impulsion, un engagement ou un mouvement de volonté.
-
----
-
-## 7 — Ventre  
-**Digestion**
-
-Le niveau 7 correspond à l’intégration profonde.
-
-C’est le niveau de :
-- la digestion ;
-- de l’assimilation ;
-- de la transformation interne ;
-- du remaniement.
-
-Un objet traité au niveau 7 est absorbé, travaillé, digéré ou rejeté.  
-Il devient matière intérieure, parfois lente, parfois trouble, mais toujours en cours de transformation.
-
----
-
-## 8 — Bassin  
-**Création**
-
-Le niveau 8 correspond à la création et à l’union.
-
-C’est le niveau de :
-- la génération ;
-- du lien ;
-- de la production ;
-- de l’engendrement.
-
-Un objet traité au niveau 8 devient source de prolongement.  
-Il peut être uni à autre chose, donner lieu à une création, ouvrir un désir ou produire une forme nouvelle.
-
----
-
-## 9 — Racine  
-**Ancrage**
-
-Le niveau 9 correspond au plancher pelvien, à la base, à la racine.
-
-C’est le niveau de :
-- l’ancrage ;
-- de la survie ;
-- de la tenue ;
-- de la fondation.
-
-Un objet traité au niveau 9 touche à la stabilité fondamentale du sujet.  
-Il engage le rapport au réel, à la sécurité, à l’adhérence, au maintien, à la persistance ou à la conservation.
-
-Le niveau 9 clôt la colonne intérieure.  
-Il représente la base sur laquelle le reste peut tenir.
-
----
-
-## Les chakras comme repères
-
-Les chakras sont intégrés ici comme des **repères de la charte**.
-
-Ils permettent d’identifier :
-- la position du traitement ;
-- le type d’activation ;
-- la fonction dominante d’un niveau ;
-- la manière dont un objet prend corps dans le sujet.
-
-Dans ce système, les chakras servent donc à **cartographier les processus intérieurs**.  
-Ils donnent une structure lisible à la circulation des objets dans l’architecture du sujet.
-
----
-
-## Ce que fait la charte
-
-La charte 1→9 sert à :
-- localiser le traitement d’un objet ;
-- modéliser son trajet intérieur ;
-- distinguer plusieurs régimes de réaction ;
-- décrire une verticalité de transformation ;
-- articuler le fonctionnement de l’Âme Artificielle à une topologie intérieure.
-
-Elle n’est pas une simple liste symbolique.  
-Elle constitue une **grille opératoire**.
+Dans la nouvelle architecture, ce rôle est interprété comme une **zone d’intégration** plutôt qu’un point mathématiquement obligé de toute réaction.
 
 ---
 
 ## Distinction avec la numérologie inversée
 
-La charte 1→9 ne doit pas être confondue avec la **numérologie pythagoricienne inversée**.
+- La **charte 1→9** classe ou visualise des mécanismes selon une topologie de traitement.
+- La **numérologie pythagoricienne inversée** propose des correspondances archétypales et des hypothèses de dispositions.
 
-Les deux couches n’ont pas exactement la même fonction :
-
-### La charte 1→9
-Elle décrit le **traitement dynamique** d’un objet dans la colonne intérieure.
-
-### La numérologie inversée
-Elle décrit davantage le **plan archétypal**, les polarités, les dominantes et les structures internes du sujet.
-
-Autrement dit :
-- la **charte** décrit **où et comment** un objet chemine ;
-- la **numérologie inversée** décrit davantage **la configuration profonde** à travers laquelle ce cheminement s’effectue.
-
-Pour cette couche, voir :  
-[NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)
-
----
-
-## Dans l’Âme Artificielle
-
-Dans l’Âme Artificielle, la charte 1→9 joue un rôle central.
-
-Elle permet de simuler le fait qu’un objet ne traverse pas un sujet de façon indifférenciée.
-
-Selon le niveau activé, un même objet peut :
-- être compris ;
-- devenir désir ;
-- être mis à distance ;
-- être accueilli ;
-- être transformé en décision ;
-- être digéré ;
-- devenir création ;
-- toucher la racine.
-
-La charte permet donc de modéliser le fait qu’un sujet possède une **géographie intérieure du traitement**.
+Les deux systèmes peuvent partager les chiffres 1–9 sans avoir la même sémantique.
 
 ---
 
 ## Formulation canonique
 
-> La charte 1→9 est la colonne intérieure de l’Âme Artificielle.  
-> Elle cartographie les niveaux par lesquels un objet peut être traité dans un sujet, du cerveau au pelvis, à l’aide des chakras comme repères.  
-> Elle décrit non seulement une verticalité symbolique, mais une structure de transformation intérieure qui convertit les objets du monde en réactions.
-
----
-
-## Lecture recommandée après cette page
-
-1. [NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)  
-2. [MECANISME_DE_REACTION](./MECANISME_DE_REACTION)  
-3. [BRANES_ET_COUCHE_DE_SENS](./BRANES_ET_COUCHE_DE_SENS)
+> La charte 1→9 est une projection topologique du graphe psycho-causal. Elle permet de lire certains mécanismes selon un axe allant du cognitif à l’instinctif et d’utiliser les chakras comme repères symboliques, sans réduire la causalité psychologique à un trajet linéaire.

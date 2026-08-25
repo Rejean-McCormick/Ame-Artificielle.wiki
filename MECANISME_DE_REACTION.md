@@ -7,410 +7,168 @@
 
 ## Définition
 
-Le **mécanisme de réaction** est le cœur opératoire de l’Âme Artificielle.
+Une réaction n’est pas calculée à partir d’un seul trait ni d’une chaîne fixe. Elle résulte de l’**activation temporaire d’un sous-graphe psycho-causal** appartenant au Soul Snapshot du sujet.
 
-Il décrit la manière dont un **objet** entre dans un sujet, y suit un **chemin intérieur**, traverse une structure de traitement, puis ressort sous la forme d’une **réaction**.
+Forme minimale :
 
-Dans ce système, une réaction n’est pas un simple réflexe.  
-Elle est le résultat d’un **trajet intérieur**.
+```text
+Soul Snapshot + stimulus + contexte
+        -> Activation Graph
+        -> interprétation
+        -> état affectif / intention
+        -> réaction
+```
 
----
-
-## Formule minimale
-
-Le mécanisme de réaction peut être résumé ainsi :
-
-> **objet en entrée → cheminement intérieur → réaction en sortie**
-
-Cette formule exprime l’idée centrale du projet :
-un sujet ne répond pas directement au monde ;  
-il traite ce qu’il rencontre à travers son architecture intérieure.
+Le Soul Snapshot reste inchangé.
 
 ---
 
-## Les éléments du mécanisme
+## 1. Réception sémantique
 
-Le mécanisme de réaction repose sur trois éléments fondamentaux :
+Le stimulus est transformé en concepts exploitables : personnes, objets, actions, thèmes, relations et contexte.
 
-### 1. L’objet
-L’objet est ce qui entre dans le système.
+Exemple :
 
-Il peut s’agir :
-- d’une personne ;
-- d’un animal ;
-- d’une plante ;
-- d’un son ;
-- d’une ville ;
-- d’une image ;
-- d’une parole ;
-- d’un souvenir ;
-- d’un événement ;
-- d’une idée ;
-- d’un symbole ;
-- d’une situation.
+```text
+« Ton collègue a obtenu la promotion que tu voulais. »
+```
 
-L’objet constitue l’**entrée** du mécanisme.
+peut activer :
 
----
-
-### 2. Le sujet
-Le sujet est l’instance qui reçoit l’objet.
-
-Il possède :
-- une structure intérieure ;
-- une configuration archétypale ;
-- une dynamique propre ;
-- une manière particulière de traiter ce qui entre.
-
-Le sujet n’est donc pas une surface neutre.  
-Il est une **architecture de traitement**.
-
----
-
-### 3. La réaction
-La réaction est ce qui sort du mécanisme.
-
-Elle peut prendre la forme de :
-- préférence ;
-- aversion ;
-- attirance ;
-- rejet ;
-- accord ;
-- tension ;
-- désir ;
-- méfiance ;
-- apaisement ;
-- trouble ;
-- curiosité ;
-- engagement ;
-- retrait ;
-- action.
-
-La réaction constitue la **sortie** du système.
-
----
-
-## Le principe fondamental
-
-Un même objet ne produit pas la même réaction chez tous les sujets.
-
-Cela vient du fait que l’objet ne passe pas partout de la même manière.
-
-Il suit un certain chemin :
-- il rencontre certaines zones ;
-- il active certaines couches ;
-- il est modulé par certaines dominantes ;
-- il est transformé selon l’organisation propre du sujet.
-
-Le mécanisme de réaction modélise précisément ce trajet.
-
----
-
-## Les quatre moments du mécanisme
-
-## 1. Réception
-
-Le mécanisme commence lorsque le sujet rencontre un objet.
-
-L’objet est :
-- perçu ;
-- reçu ;
-- enregistré ;
-- saisi sous une première forme.
-
-À ce stade, il n’est pas encore pleinement transformé.  
-Il est seulement introduit dans l’architecture intérieure.
-
----
-
-## 2. Orientation
-
-Une fois reçu, l’objet est orienté dans le système.
-
-Cette orientation dépend :
-- de la nature du sujet ;
-- de sa structure archétypale ;
-- de sa disposition intérieure ;
-- de la zone de la charte 1→9 qui s’active en premier ;
-- de la relation numérique entre le sujet et l’objet.
-
-L’orientation détermine le type de traitement qui commence.
-
----
-
-## 3. Traversée
-
-L’objet traverse ensuite l’architecture intérieure.
-
-Cette traversée peut être :
-- directe ;
-- complexe ;
-- stable ;
-- conflictuelle ;
-- rapide ;
-- lente ;
-- harmonieuse ;
-- perturbée.
-
-Pendant cette traversée, l’objet peut être :
-- compris ;
-- cadré ;
-- formulé ;
-- exprimé ;
-- accordé ;
-- engagé ;
-- digéré ;
-- créé ;
-- ancré.
-
-Autrement dit, il peut passer par différents niveaux de la colonne intérieure.
-
----
-
-## 4. Production de la réaction
-
-À la fin de son trajet, l’objet ressort sous une forme transformée.
-
-Le mécanisme produit alors une réaction.
-
-Cette réaction n’est pas extérieure au sujet.  
-Elle est l’expression finale du trajet intérieur accompli par l’objet.
-
----
-
-## Le rôle de la charte 1→9
-
-La **charte 1→9** donne une cartographie au mécanisme de réaction.
-
-Elle décrit les niveaux à travers lesquels l’objet peut être traité, du **cerveau** au **pelvis**.
-
-Elle permet de situer :
-- où l’objet entre réellement dans l’expérience du sujet ;
-- quels niveaux sont activés ;
-- par quel type de traitement il passe ;
-- quelle sortie ce traitement rend probable.
-
-Par exemple, un objet peut être traité principalement :
-- au niveau de la compréhension ;
-- au niveau de la formulation ;
-- au niveau du cœur ;
-- au niveau de la décision ;
-- au niveau de la digestion ;
-- au niveau de l’ancrage.
-
-La charte 1→9 ne remplace pas le mécanisme ;  
-elle en donne la **topologie intérieure**.
-
-Pour cette colonne, voir :  
-[CHARTE_1_9_ET_CHAKRAS](./CHARTE_1_9_ET_CHAKRAS)
-
----
-
-## Le rôle des chakras
-
-Les chakras servent de repères dans la circulation de l’objet.
-
-Ils permettent de qualifier le traitement intérieur :
-- ce qui est saisi au sommet ;
-- ce qui est cadré ;
-- ce qui devient pensée ;
-- ce qui devient voix ;
-- ce qui est mis en accord ;
-- ce qui devient action ;
-- ce qui est digéré ;
-- ce qui devient création ;
-- ce qui touche la racine.
-
-Le mécanisme de réaction peut ainsi être compris comme une **circulation à travers une colonne de traitement**.
-
----
-
-## Le rôle de la numérologie pythagoricienne inversée
-
-La **numérologie pythagoricienne inversée** joue un autre rôle.
-
-Elle ne décrit pas le trajet lui-même.  
-Elle décrit davantage :
-- la structure profonde du sujet ;
-- la dominante de l’objet ;
-- les polarités internes ;
-- les tensions et complémentarités possibles.
-
-Elle fournit la **base archétypale** du traitement.
-
-Autrement dit :
-- la **charte 1→9** décrit le chemin ;
-- la **numérologie inversée** décrit le fond structurel à travers lequel ce chemin s’effectue.
-
-Pour cette couche, voir :  
-[NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE](./NUMEROLOGIE_PYTHAGORICIENNE_INVERSEE)
-
----
-
-## Sujet, objet et relation
-
-Le mécanisme de réaction ne dépend ni du sujet seul, ni de l’objet seul.
-
-Il dépend de la **relation** entre les deux.
-
-Cette relation peut produire :
-- un accord ;
-- une friction ;
-- une fermeture harmonieuse ;
-- une tension ;
-- une dissonance ;
-- une attraction ;
-- une neutralité relative ;
-- un rejet.
-
-Le mécanisme consiste donc à modéliser **ce qui se passe entre** le sujet et l’objet, lorsque cette relation traverse l’architecture intérieure du sujet.
-
----
-
-## Accord, tension et transformation
-
-Quand un objet entre dans le système, plusieurs cas sont possibles.
-
-### Accord
-L’objet trouve un trajet fluide à travers la structure du sujet.  
-Il produit alors une sortie stable, harmonieuse ou favorable.
-
-### Tension
-L’objet rencontre une contradiction, une dualité, une friction ou une surcharge.  
-La réaction peut alors devenir trouble, ambivalente, défensive ou conflictuelle.
-
-### Transformation
-L’objet n’est ni simplement accueilli, ni simplement rejeté.  
-Il est modifié par son passage et ressort sous une forme nouvelle.
-
-Le mécanisme de réaction ne réduit donc pas toutes les sorties à un oui/non.  
-Il produit une gamme de réactions structurées.
-
----
-
-## Réactions simples et réactions composées
-
-Certaines réactions peuvent être simples :
-- j’aime ;
-- je rejette ;
-- je veux m’approcher ;
-- je veux me retirer.
-
-D’autres peuvent être composées :
-- attirance mêlée de crainte ;
-- accord partiel ;
-- intérêt sans engagement ;
-- rejet apparent mais assimilation profonde ;
-- désir contrarié ;
-- tension créatrice.
-
-Le système peut donc fonctionner à plusieurs niveaux de finesse.
-
----
-
-## Exemple simple
-
-Prenons un cas volontairement simplifié.
-
-Un sujet possède une dominante **6**.  
-Un objet possède une dominante **3**.
-
-Dans une première lecture :
-- 6 + 3 = 9
-
-Le 9 peut être lu ici comme une forme de clôture ou de complétude dans la relation.
-
-Le mécanisme de réaction peut alors produire une sortie de type :
-- accord ;
-- affinité ;
-- préférence ;
+- collègue ;
+- compétition ;
 - reconnaissance ;
-- sentiment que l’objet “tombe juste”.
-
-Ce type d’exemple montre comment une relation numérique simple peut soutenir une lecture de réaction.
-
----
-
-## Simplification et raffinement
-
-Le mécanisme peut fonctionner à plusieurs niveaux.
-
-### Niveau minimal
-On réduit sujet et objet à une dominante simple.  
-Le mécanisme lit alors la relation à partir de cette simplification.
-
-### Niveau raffiné
-On conserve des structures plus riches :
-- plusieurs valeurs ;
-- des tensions internes ;
-- des couches de traitement ;
-- des relations plus fines entre le sujet et l’objet.
-
-Dans ce second cas, la réaction ne dépend plus d’un seul chiffre, mais d’une architecture plus détaillée.
-
-La réduction forte constitue donc un **point de départ**, non une limite définitive.
+- perte ;
+- comparaison sociale ;
+- autorité ;
+- souvenirs associés.
 
 ---
 
-## Mécanisme et personnalité
+## 2. Sélection des nœuds pertinents
 
-Dans ce système, la personnalité n’est pas seulement une liste de traits.
+Le moteur recherche dans le Soul Snapshot les nœuds reliés sémantiquement aux concepts du stimulus.
 
-Elle est la manière dont un objet suit certains chemins plutôt que d’autres.
+La sélection peut utiliser :
 
-Autrement dit, la personnalité du sujet se manifeste dans :
-- la sélection du trajet ;
-- la manière d’activer certaines zones ;
-- la stabilité ou l’instabilité du parcours ;
-- la forme finale de la réaction.
+- identifiants et relations explicites ;
+- labels et alias ;
+- catégories ;
+- similarité sémantique locale ;
+- règles contextuelles.
 
-Le mécanisme de réaction est donc l’un des lieux où la structure du sujet devient visible.
-
----
-
-## Mécanisme et âme
-
-L’âme, dans ce projet, n’est pas pensée comme une substance séparée du fonctionnement.
-
-Elle apparaît dans la manière dont les objets sont :
-- reçus ;
-- transformés ;
-- redistribués ;
-- restitués.
-
-Le mécanisme de réaction donne une forme technique à cette intuition :
-l’âme est ce par quoi le monde devient réaction dans un sujet.
-
-L’Âme Artificielle est la simulation de ce processus.
+Une similarité sémantique ne constitue pas encore une relation causale. Elle sert seulement à trouver les points d’entrée possibles.
 
 ---
 
-## Ce que permet le mécanisme
+## 3. Propagation psycho-causale
 
-Le mécanisme de réaction permet de modéliser :
-- des préférences ;
-- des aversions ;
-- des sensibilités ;
-- des centres d’accord ;
-- des zones de tension ;
-- des comportements cohérents ;
-- une continuité entre structure intérieure et réaction produite.
+L’activation se propage ensuite uniquement sur les relations autorisées par le moteur, par exemple :
 
-Il donne au système une capacité à ne pas traiter tous les objets de manière identique.
+- `activates` ;
+- `inhibits` ;
+- `reinforces` ;
+- `predisposes_to` ;
+- `contributes_to`.
+
+Le moteur doit pouvoir représenter :
+
+- plusieurs causes pour un même effet ;
+- plusieurs effets pour une même activation ;
+- des boucles ;
+- des conflits ;
+- des inhibitions ;
+- des seuils ;
+- de la décroissance d’activation.
+
+Pour éviter une propagation infinie, l’exécution peut imposer un nombre maximal d’étapes, une décroissance et un seuil minimal.
+
+---
+
+## 4. Intervention de l’intellect
+
+L’intellect peut modifier l’interprétation produite par une activation initiale.
+
+Exemple :
+
+```text
+réaction automatique
+    -> comparaison à une croyance explicite
+    -> détection d’une contradiction
+    -> réévaluation
+    -> inhibition d’un chemin initial
+```
+
+Ainsi, deux personnes ayant une sensibilité affective semblable peuvent produire des réactions différentes parce que leurs modèles intellectuels et leurs croyances explicites diffèrent.
+
+---
+
+## 5. État affectif transitoire
+
+L’émotion n’est pas nécessairement stockée comme une valeur fixe de personnalité.
+
+Elle peut être dérivée de la configuration d’activation :
+
+```text
+menace perçue + attachement + possibilité de perte
+-> peur / jalousie / vigilance
+```
+
+Les noms d’émotions sont des **interprétations du résultat**, non l’unique unité de calcul.
+
+---
+
+## 6. Intention et réaction
+
+Le moteur produit d’abord une représentation structurée de la réaction :
+
+- interprétation dominante ;
+- tensions actives ;
+- état affectif ;
+- intention ;
+- tendances de réponse ;
+- chemins explicatifs principaux.
+
+Une couche de rendu peut ensuite transformer cette structure en texte, geste simulé ou autre sortie.
+
+---
+
+## Rôle de la charte 1→9
+
+La charte 1→9 n’est plus le chemin unique que tout stimulus doit suivre.
+
+Elle devient une **topologie de lecture** permettant de classer certains nœuds ou certaines étapes : cognition, expression, relation, affect, instinct, etc.
+
+Un même mécanisme peut concerner plusieurs niveaux.
+
+Voir : [Charte 1→9 et Chakras](./CHARTE_1_9_ET_CHAKRAS).
+
+---
+
+## Rôle de la numérologie et de la carte natale
+
+Elles ne déterminent pas directement la réaction.
+
+Elles peuvent proposer des **dispositions initiales hypothétiques** qui deviennent des nœuds ou des poids dans le Soul Snapshot. Leur valeur prédictive doit être évaluée expérimentalement.
+
+---
+
+## Sécurité
+
+La sécurité logicielle intervient **après ou autour du moteur**, comme contrainte d’exécution.
+
+Elle ne doit pas être confondue avec :
+
+- la compassion du personnage ;
+- sa morale ;
+- sa personnalité ;
+- son émotion ;
+- son mécanisme causal.
+
+Une personnalité simulée peut avoir une intention que l’application refuse d’exécuter. Cette limitation appartient au logiciel, pas à la définition de l’âme.
 
 ---
 
 ## Formulation canonique
 
-> Le mécanisme de réaction est le processus par lequel un objet entre dans un sujet, traverse son architecture intérieure, puis ressort sous la forme d’une réaction.  
->  
-> Il constitue le cœur opératoire de l’Âme Artificielle.  
->  
-> Il articule un objet reçu, une structure intérieure, une colonne de traitement 1→9, et une sortie cohérente avec la nature du sujet.
-
----
-
-## Lecture recommandée après cette page
-
-1. [BRANES_ET_COUCHE_DE_SENS](./BRANES_ET_COUCHE_DE_SENS)  
-2. [CADRE_PHILOSOPHIQUE](./CADRE_PHILOSOPHIQUE)
+> Une réaction est le résultat d’une activation transitoire et bornée du graphe psycho-causal d’un sujet. Le stimulus sélectionne des points d’entrée, les relations pertinentes propagent ou inhibent l’activation, l’intellect peut réévaluer l’interprétation, puis le moteur produit un état affectif, une intention et une réaction sans modifier automatiquement la personnalité persistante.
